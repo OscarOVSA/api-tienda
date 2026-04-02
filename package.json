@@ -1,0 +1,18 @@
+{
+  "name": "api-tienda",
+  "version": "1.0.0",
+  "description": "API REST de una tienda usando Node.js y Express",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon src/app.js",
+    "start": "node src/app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

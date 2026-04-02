@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Lenovo",
+    "categoria": "Tecnología",
+    "precio": 450000,
+    "stock": 8,
+    "marca": "Lenovo"
+  },
+  {
+    "id": 2,
+    "nombre": "Mouse Inalámbrico",
+    "categoria": "Accesorios",
+    "precio": 15000,
+    "stock": 25,
+    "marca": "Logitech"
+  },
+  {
+    "id": 3,
+    "nombre": "Teclado Mecánico RGB",
+    "categoria": "Accesorios",
+    "precio": 42000,
+    "stock": 20,
+    "marca": "Redragon"
+  },
+  {
+    "id": 4,
+    "nombre": "Monitor Samsung 24",
+    "categoria": "Tecnología",
+    "precio": 120000,
+    "stock": 6,
+    "marca": "Samsung"
+  },
+  {
+    "id": 6,
+    "nombre": "Parlante Portátil",
+    "categoria": "Audio",
+    "precio": 32000,
+    "stock": 10,
+    "marca": "Sony"
+  },
+  {
+    "id": 7,
+    "nombre": "Tablet Samsung",
+    "categoria": "Tecnología",
+    "precio": 210000,
+    "stock": 7,
+    "marca": "Samsung"
+  },
+  {
+    "id": 8,
+    "nombre": "Cargador USB-C",
+    "categoria": "Accesorios",
+    "precio": 12000,
+    "stock": 30,
+    "marca": "Xiaomi"
+  },
+  {
+    "id": 9,
+    "nombre": "Disco SSD 500GB",
+    "categoria": "Almacenamiento",
+    "precio": 55000,
+    "stock": 9,
+    "marca": "Kingston"
+  },
+  {
+    "id": 10,
+    "nombre": "Memoria USB 64GB",
+    "categoria": "Almacenamiento",
+    "precio": 9000,
+    "stock": 40,
+    "marca": "Sandisk"
+  },
+  {
+    "id": 11,
+    "nombre": "Webcam HD",
+    "categoria": "Accesorios",
+    "precio": 25000,
+    "stock": 11,
+    "marca": "HP"
+  },
+  {
+    "id": 12,
+    "nombre": "Impresora Epson",
+    "categoria": "Oficina",
+    "precio": 89000,
+    "stock": 5,
+    "marca": "Epson"
+  },
+  {
+    "id": 13,
+    "nombre": "Smartwatch Xiaomi",
+    "categoria": "Tecnología",
+    "precio": 65000,
+    "stock": 14,
+    "marca": "Xiaomi"
+  }
+]
